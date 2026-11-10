@@ -1,0 +1,4 @@
+litellm==1.108.3
+python-dotenv==1.2.4
+tiktoken==0.14.0
+tenacity==9.2.1
