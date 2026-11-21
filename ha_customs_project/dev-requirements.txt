@@ -1,0 +1,6 @@
+pytest
+setuptools
+wheel
+websockets
+python-dotenv
+# TODO: update the necessary requirements to develop this package

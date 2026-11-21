@@ -1,0 +1,60 @@
+status,platform,device,new_device_name,device_area,entity_id,old_entity_name,new_entity_name,notes
+change,mqtt,kitchen_dev_led (Tasmota Shelly 1),Kitchen Devices LED Strip,,switch.kitchen_l_kitchen_top_light,Kitchen Devices LED Strip,<main entity>,
+change,mqtt,fbalc_lights (Tasmota Generic),Front Balcony Lights,,switch.backroom_l_backroom_l,Front Balcony Lights,<main entity>,
+change,mqtt,bathrooml (Tasmota Sonoff Mini),Bathroom Light,,switch.master_bedroom_master_bedroom,Bathroom Light,<main entity>,
+change,mqtt,kitchen_ml (Tasmota Sonoff Mini),Children's Bedroom Light,,switch.ch_bedroom_l_children_bedroom_light,Children's Bedroom Light,<main entity>,
+change,mqtt,back_l (Tasmota Shelly 1),Back Room Lights,,switch.back_l_backroom_lights,Back Room Lights,<main entity>,
+change,kodi,Frame-PC (Kodi ),Frame,,media_player.osmc,Frame,<main entity>,
+change,tasmota,Kitchen_devs (Tasmota Gosund SP111),Kitchen Devices,,switch.kitchen_devs,Kitchen Devices,<main entity>,
+change,esphome,Basement Occupancy Sensor (Espressif esp32dev),Basement Presense Sensor,,binary_sensor.mmwave_presence_detection,Basement Presense Sensor,<main entity>,
+change,tuya,EUROLAMP ARGBCW1.1 (Tuya ),Night Light,,light.eurolamp_argbcw1_1,Night Light,<main entity>,
+change,shelly,shelly1-500291EFFB5D (Shelly Shelly 1),Back Room Light,,switch.shelly1_500291effb5d,Back Room Light,<main entity>,
+change,shelly,shellyplus1-7c87ce559dbc (Shelly Shelly Plus 1),Children Bedroom Light,,light.shellyplus1_7c87ce559dbc_switch_0,Children Bedroom Light,<main entity>,
+change,shelly,shelly1-F4CFA2748320 (Shelly Shelly 1),Dining Room Light,,switch.shelly1_f4cfa2748320,Dining Room Light,<main entity>,
+change,shelly,Power_Monitor (Shelly Shelly 3EM),Water Heater,,switch.power_monitor,Water Heater,<main entity>,
+change,shelly,shelly1pm-D8BFC01A1642 (Shelly Shelly 1PM),Dishwasher,,switch.shelly1pm_d8bfc01a1642,Dishwasher,<main entity>,
+change,shelly,shellyplus2pm-e465b86004d0 (Shelly Shelly Plus 2PM),Shutter Right,,cover.shutter_right_dn,Shutter Right,<main entity>,
+change,shelly,shellyplus2pm-e465b8925808 (Shelly Shelly Plus 2PM),Shutter Left,,cover.shutter_left_up,Shutter Left,<main entity>,
+change,shelly,shelly1pm-98CDAC2E1CD1 (Shelly Shelly 1PM),Washing Machine,,switch.shelly1pm_98cdac2e1cd1,Washing Machine,<main entity>,
+change,shelly,Masterbedroom (Shelly Shelly 1),Master Bedroom,,switch.masterbedroom,Master Bedroom,<main entity>,
+change,esphome,children_bedroom_air_sensor (Espressif lolin_s2_mini),Children's Bedroom Air Quality,,sensor.children_bedroom_air_sensor_particulate_matter_25m_concentration_2,Children's Bedroom Air Quality,<main entity>,
+change,esphome,basement_door_sensor (Beken cb3s),Basement Door Sensor,,binary_sensor.basement_door_sensor_door,Basement Door Sensor,<main entity>,
+change,tapo,Living room smart plug (TP-Link P110),Filament Dehydrator,,switch.living_room_smart_plug,Filament Dehydrator,<main entity>,
+change,shelly,kitchenledspot Output 0 (Shelly Shelly Plus 2PM),Kitchen LED Strip,,switch.kitchenledspot_switch_0,Kitchen LED Strip,<main entity>,
+change,shelly,kitchenledspot Output 1 (Shelly Shelly Plus 2PM),Kitchen Spot Lights,,switch.kitchenledspot_switch_1,Kitchen Spot Lights,<main entity>,
+change,shelly,shellyswitch25-68C63AF9A2F6 Channel 1 (Shelly Shelly 2.5),Corridor Light,,switch.shellyswitch25_68c63af9a2f6_channel_1,Corridor Light,<main entity>,
+change,shelly,shellyswitch25-68C63AF9A2F6 Channel 2 (Shelly Shelly 2.5),Top Cupboard Light,,switch.shellyswitch25_68c63af9a2f6_channel_2,Top Cupboard Light,<main entity>,
+change,androidtv_remote,vtv-cbedroom (Sagemcom Vodafone TV 3),Smart TV - Children's Bedroom,,media_player.vtv_cbedroom_2,Smart TV - Children's Bedroom,<main entity>,
+change,tuya,EUROLAMP CRGBCW2 147-77902 2 (Tuya EUROLAMP CRGBCW2 147-77902),Bedside lamp - Left,,light.eurolamp_crgbcw2_147_77902_2,Bedside lamp - Left,<main entity>,
+change,shelly,shellydimmer2-48E7297D3A60 (Shelly Shelly Dimmer 2),Living Room Lights,,light.shellydimmer2_48e7297d3a60,Living Room Lights,<main entity>,
+change,tuya,EUROLAMP CRGBCW2 147-77902 4 (Tuya EUROLAMP CRGBCW2 147-77902),Bedside lamp - Right,,light.eurolamp_crgbcw2_147_77902,Bedside lamp - Right,<main entity>,
+change,tuya,Living room Fancoil (Tuya Air thermostat),Fan Coil Bottom,,climate.air_thermostat,Fan Coil Bottom,<main entity>,
+change,tuya,Master Bedroom Fancoil (Tuya Air thermostat),Fan Coil Bottom,,climate.air_thermostat_2,Fan Coil Bottom,<main entity>,
+change,zha,LUMI lumi.sensor_magnet (LUMI lumi.sensor_magnet),Master Bedroom Window,,binary_sensor.lumi_lumi_sensor_magnet_opening,Master Bedroom Window,<main entity>,
+skipped,mqtt,Library Light (Tasmota Sonoff Basic),,,,,,device already renamed by you (use --include-renamed-devices to process)
+skipped,mqtt,CoreXY Power Strip (Tasmota Sonoff Pow R2),,,,,,device already renamed by you (use --include-renamed-devices to process)
+skipped,mqtt,Lab_bench_strip_P1 (Tasmota Gosund_P1),,,,,,"several renamed primary entities (multi-channel device?) - fix by hand: switch.lab_bench_strip_p1='Soldering Station', switch.lab_bench_strip_p2='Lab bench Light', switch.lab_bench_strip_p3='Overhead Lamp', switch.lab_bench_strip_usb='Lab Bench USB'"
+skipped,mqtt,Oscilloscope (Tasmota GosundP1),,,,,,"several renamed primary entities (multi-channel device?) - fix by hand: switch.sink_strip_p2='Bench PSU', switch.sink_strip_p3='Desoldering Station', switch.sink_strip_usb='Library USB', sensor.sink_strip_p1_energy_power='Oven Consumption', sensor.sink_strip_p1_energy_current='Oven Power'"
+skipped,mqtt,oven_strip (Tasmota Gosund_P1),,,,,,"several renamed primary entities (multi-channel device?) - fix by hand: switch.oven_strip='Sink P1', switch.tasmota2='Sink P2', switch.tasmota3='Sink P3', switch.tasmota4='Sink USB', sensor.oven_strip_energy_power='Sink Consumption', sensor.oven_strip_energy_current='Sink Power'"
+skipped,mqtt,basement_vbot (Tasmota Sonoff TH),,,,,,"several renamed primary entities (multi-channel device?) - fix by hand: sensor.basement_vbot_am2301_temperature='Basement Temperature', sensor.basement_vbot_am2301_humidity='Basement Humidity', sensor.basement_vbot_am2301_dewpoint='Basement Dewpoint', switch.basement_vbot='VZbot Power Strip'"
+skipped,mqtt,kitchen_oven_strip (Tasmota Gosund_P1),,,,,,"several renamed primary entities (multi-channel device?) - fix by hand: switch.kitchen_oven_strip_2='Oven P1', switch.mqtt_5e6a0f_rl_2='Oven P2', switch.mqtt_5e6a0f_rl_3='Oven P3', switch.mqtt_5e6a0f_rl_4='Oven USB'"
+skipped,esphome,living_room_air_sensor (Espressif lolin_s2_mini),,,,,,"several renamed primary entities (multi-channel device?) - fix by hand: sensor.living_room_air_sensor_particulate_matter_25m_concentration='Living Room Air Quality', sensor.living_room_air_sensor_particulate_matter_2_5_m_concentration='Living Room Air Quality'"
+skipped,shelly,PhaseA-BL (Shelly Shelly 3EM),,,,,,"several renamed primary entities (multi-channel device?) - fix by hand: sensor.phasea_bl_power='Phase A Current Consumption', sensor.phasea_bl_energy='Phase A Total Consumption', sensor.phasea_bl_voltage='Phase A Voltage'"
+skipped,shelly,PhaseB-BR (Shelly Shelly 3EM),,,,,,"several renamed primary entities (multi-channel device?) - fix by hand: sensor.phaseb_br_power='Phase B Current Consumption', sensor.phaseb_br_energy='Phase B Total Consumption', sensor.phaseb_br_voltage='Phase B Voltage'"
+skipped,shelly,PhaseC-RD (Shelly Shelly 3EM),,,,,,"several renamed primary entities (multi-channel device?) - fix by hand: sensor.phasec_rd_power='Phase C Current Consumption', sensor.phasec_rd_energy='Phase C Total Consumption', sensor.phasec_rd_voltage='Phase C Voltage'"
+skipped,zha,LUMI lumi.sensor_ht (LUMI lumi.sensor_ht),,,,,,"several renamed primary entities (multi-channel device?) - fix by hand: sensor.lumi_lumi_sens_temperature='Temperature', sensor.lumi_lumi_sens_humidity='Humidity'"
+skipped,zha,LUMI lumi.sensor_motion_mbed (LUMI lumi.sensor_motion),,,,,,device already renamed by you (use --include-renamed-devices to process)
+skipped,zha,LUMI lumi.sensor_motion_corr (LUMI lumi.sensor_motion),,,,,,device already renamed by you (use --include-renamed-devices to process)
+skipped,zha,LUMI lumi.sens_th_bath (LUMI lumi.sensor_ht),,,,,,device already renamed by you (use --include-renamed-devices to process)
+skipped,zha,LUMI lumi.sens_th_kitch (LUMI lumi.sens),,,,,,device already renamed by you (use --include-renamed-devices to process)
+skipped,zha,LUMI lumi.sensor_motion_kitch (LUMI lumi.sensor_motion),,,,,,device already renamed by you (use --include-renamed-devices to process)
+skipped,zha,LUMI lumi.sensor_magnet_b_dor (LUMI lumi.sensor_magnet),,,,,,device already renamed by you (use --include-renamed-devices to process)
+skipped,zha,LUMI lumi.sens_th_lroom (LUMI lumi.sensor_ht),,,,,,device already renamed by you (use --include-renamed-devices to process)
+skipped,zha,LUMI lumi.sensor_motion_lroom (LUMI lumi.sensor_motion),,,,,,device already renamed by you (use --include-renamed-devices to process)
+skipped,zha,LUMI lumi.sensor_magnet_lroom_r (LUMI lumi.sensor_magnet),,,,,,device already renamed by you (use --include-renamed-devices to process)
+skipped,zha,LUMI lumi.sensor_magnet_cbrm (LUMI lumi.sensor_magnet),,,,,,device already renamed by you (use --include-renamed-devices to process)
+skipped,zha,LUMI lumi.sensor_motion_cbrm (LUMI lumi.sensor_motion),,,,,,device already renamed by you (use --include-renamed-devices to process)
+skipped,zha,LUMI lumi.sensor_ht_cbr (LUMI lumi.sensor_ht),,,,,,device already renamed by you (use --include-renamed-devices to process)
+skipped,zha,LUMI lumi.sensor_magnet_lroom_l (LUMI lumi.sensor_magnet),,,,,,device already renamed by you (use --include-renamed-devices to process)
+skipped,zha,LUMI lumi.sensor_magnet_mdr (LUMI lumi.sensor_magnet),,,,,,device already renamed by you (use --include-renamed-devices to process)
+skipped,zha,Living Room Temperature DR (eWeLink SNZB-02P),,,,,,device already renamed by you (use --include-renamed-devices to process)

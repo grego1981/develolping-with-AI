@@ -1,0 +1,63 @@
+﻿device_id,platform,device_name,new_device_name,entity_id,entity_name,new_entity_name,reason
+84f6e60367f501565786a5742b824044,mqtt,Library Light,Library Light,switch.tasmota,Library Light,<main>,device already renamed by you (use --include-renamed-devices to process)
+84f6e60367f501565786a5742b824044,mqtt,Library Light,Library Light,binary_sensor.tasmota_button1,Button1,,
+84f6e60367f501565786a5742b824044,mqtt,Library Light,Library Light,sensor.tasmota_status,Status,,
+36818483940ed7e42b5c5026bef289e5,mqtt,CoreXY Power Strip,VZbot Power Strip,switch.tasmota_3,VZbot Power Strip,<main>,device already renamed by you (use --include-renamed-devices to process)
+36818483940ed7e42b5c5026bef289e5,mqtt,CoreXY Power Strip,VZbot Power Strip,binary_sensor.tasmota_button1_3,Button1,,
+36818483940ed7e42b5c5026bef289e5,mqtt,CoreXY Power Strip,VZbot Power Strip,sensor.tasmota_energy_totalstarttime,ENERGY TotalStartTime,,
+36818483940ed7e42b5c5026bef289e5,mqtt,CoreXY Power Strip,VZbot Power Strip,sensor.tasmota_energy_total,ENERGY Total,,
+36818483940ed7e42b5c5026bef289e5,mqtt,CoreXY Power Strip,VZbot Power Strip,sensor.tasmota_energy_yesterday,ENERGY Yesterday,,
+36818483940ed7e42b5c5026bef289e5,mqtt,CoreXY Power Strip,VZbot Power Strip,sensor.tasmota_energy_today,ENERGY Today,,
+36818483940ed7e42b5c5026bef289e5,mqtt,CoreXY Power Strip,VZbot Power Strip,sensor.tasmota_energy_power,ENERGY Power,,
+36818483940ed7e42b5c5026bef289e5,mqtt,CoreXY Power Strip,VZbot Power Strip,sensor.tasmota_energy_apparentpower,ENERGY ApparentPower,,
+36818483940ed7e42b5c5026bef289e5,mqtt,CoreXY Power Strip,VZbot Power Strip,sensor.tasmota_energy_reactivepower,ENERGY ReactivePower,,
+36818483940ed7e42b5c5026bef289e5,mqtt,CoreXY Power Strip,VZbot Power Strip,sensor.tasmota_energy_factor,ENERGY Factor,,
+36818483940ed7e42b5c5026bef289e5,mqtt,CoreXY Power Strip,VZbot Power Strip,sensor.tasmota_energy_voltage,ENERGY Voltage,,
+36818483940ed7e42b5c5026bef289e5,mqtt,CoreXY Power Strip,VZbot Power Strip,sensor.tasmota_energy_current,ENERGY Current,,
+36818483940ed7e42b5c5026bef289e5,mqtt,CoreXY Power Strip,VZbot Power Strip,sensor.tasmota_status_3,Status,,
+91cf7c69e4675644923966a3490da8a1,mqtt,Lab_bench_strip_P1,,switch.lab_bench_strip_p1,Soldering Station,,"several renamed entities, no single one to name the device after"
+91cf7c69e4675644923966a3490da8a1,mqtt,Lab_bench_strip_P1,,switch.lab_bench_strip_p2,Lab bench Light,,
+91cf7c69e4675644923966a3490da8a1,mqtt,Lab_bench_strip_P1,,switch.lab_bench_strip_p3,Overhead Lamp,,
+91cf7c69e4675644923966a3490da8a1,mqtt,Lab_bench_strip_P1,,switch.lab_bench_strip_usb,Lab Bench USB,,
+e9410ecaafec9995680eb615a64d1a10,mqtt,Oscilloscope,,switch.sink_strip_p2,Bench PSU,,"several renamed entities, no single one to name the device after"
+e9410ecaafec9995680eb615a64d1a10,mqtt,Oscilloscope,,switch.sink_strip_p3,Desoldering Station,,
+e9410ecaafec9995680eb615a64d1a10,mqtt,Oscilloscope,,switch.sink_strip_usb,Library USB,,
+e9410ecaafec9995680eb615a64d1a10,mqtt,Oscilloscope,,sensor.sink_strip_p1_energy_power,Oven Consumption,,
+e9410ecaafec9995680eb615a64d1a10,mqtt,Oscilloscope,,sensor.sink_strip_p1_energy_current,Oven Power,,
+e4052786d0b16cb3d13530f6b1f003c2,mqtt,oven_strip,Sink,switch.oven_strip,Sink P1,P1,"several renamed entities, no single one to name the device after"
+e4052786d0b16cb3d13530f6b1f003c2,mqtt,oven_strip,Sink,switch.tasmota2,Sink P2,P2,
+e4052786d0b16cb3d13530f6b1f003c2,mqtt,oven_strip,Sink,switch.tasmota3,Sink P3,P3,
+e4052786d0b16cb3d13530f6b1f003c2,mqtt,oven_strip,Sink,switch.tasmota4,Sink USB,USB,
+e4052786d0b16cb3d13530f6b1f003c2,mqtt,oven_strip,Sink,sensor.oven_strip_energy_power,Sink Consumption,Consumption,
+e4052786d0b16cb3d13530f6b1f003c2,mqtt,oven_strip,Sink,sensor.oven_strip_energy_current,Sink Power,Power,
+f68d21e6aa06401a840a65bea249de18,mqtt,basement_vbot,VZbot Power Strip,sensor.basement_vbot_am2301_temperature,Basement Temperature,,"several renamed entities, no single one to name the device after"
+f68d21e6aa06401a840a65bea249de18,mqtt,basement_vbot,VZbot Power Strip,sensor.basement_vbot_am2301_humidity,Basement Humidity,,
+f68d21e6aa06401a840a65bea249de18,mqtt,basement_vbot,VZbot Power Strip,sensor.basement_vbot_am2301_dewpoint,Basement Dewpoint,,
+f68d21e6aa06401a840a65bea249de18,mqtt,basement_vbot,VZbot Power Strip,switch.basement_vbot,VZbot Power Strip,<main>,
+232ab36e9c1323ea7696130bc64dd478,mqtt,kitchen_oven_strip,Oven,switch.kitchen_oven_strip_2,Oven P1,P1,"several renamed entities, no single one to name the device after"
+232ab36e9c1323ea7696130bc64dd478,mqtt,kitchen_oven_strip,Oven,switch.mqtt_5e6a0f_rl_2,Oven P2,P2,
+232ab36e9c1323ea7696130bc64dd478,mqtt,kitchen_oven_strip,Oven,switch.mqtt_5e6a0f_rl_3,Oven P3,P3,
+232ab36e9c1323ea7696130bc64dd478,mqtt,kitchen_oven_strip,Oven,switch.mqtt_5e6a0f_rl_4,Oven USB,USB,
+d7ccf638b0713da092f7ccd206d0c1f8,esphome,living_room_air_sensor,,sensor.living_room_air_sensor_particulate_matter_25m_concentration,Living Room Air Quality,,"several renamed entities, no single one to name the device after"
+d7ccf638b0713da092f7ccd206d0c1f8,esphome,living_room_air_sensor,,sensor.living_room_air_sensor_particulate_matter_2_5_m_concentration,Living Room Air Quality,,
+e4760f8736c7b56ffb122214d8cf54dc,shelly,PhaseA-BL,Phase A,sensor.phasea_bl_power,Phase A Current Consumption,Current Consumption,"several renamed entities, no single one to name the device after"
+e4760f8736c7b56ffb122214d8cf54dc,shelly,PhaseA-BL,Phase A,sensor.phasea_bl_energy,Phase A Total Consumption,Total Consumption,
+e4760f8736c7b56ffb122214d8cf54dc,shelly,PhaseA-BL,Phase A,sensor.phasea_bl_voltage,Phase A Voltage,Voltage,
+42d242d854cb28a2aae383238c193259,shelly,PhaseB-BR,Phase B,sensor.phaseb_br_power,Phase B Current Consumption,Current Consumption,"several renamed entities, no single one to name the device after"
+42d242d854cb28a2aae383238c193259,shelly,PhaseB-BR,Phase B,sensor.phaseb_br_energy,Phase B Total Consumption,Total Consumption,
+42d242d854cb28a2aae383238c193259,shelly,PhaseB-BR,Phase B,sensor.phaseb_br_voltage,Phase B Voltage,Voltage,
+ba0cdaabd7fd1d8a903278415db84db9,shelly,PhaseC-RD,Phase C,sensor.phasec_rd_power,Phase C Current Consumption,Current Consumption,"several renamed entities, no single one to name the device after"
+ba0cdaabd7fd1d8a903278415db84db9,shelly,PhaseC-RD,Phase C,sensor.phasec_rd_energy,Phase C Total Consumption,Total Consumption,
+ba0cdaabd7fd1d8a903278415db84db9,shelly,PhaseC-RD,Phase C,sensor.phasec_rd_voltage,Phase C Voltage,Voltage,
+65247b2978e6d5a508b00966ffb2de95,zha,LUMI lumi.sensor_ht,,sensor.lumi_lumi_sens_temperature,Temperature,,"several renamed entities, no single one to name the device after"
+65247b2978e6d5a508b00966ffb2de95,zha,LUMI lumi.sensor_ht,,sensor.lumi_lumi_sens_humidity,Humidity,,
+a80f067374384f7b4e927ed55a934c2f,zha,LUMI lumi.sens_th_bath,,sensor.lumi_lumi_sens_th_bath_humidity,Humidity Bathroom,,device already renamed by you (use --include-renamed-devices to process)
+a80f067374384f7b4e927ed55a934c2f,zha,LUMI lumi.sens_th_bath,,sensor.lumi_lumi_sens_th_bath_temperature,Bathroom Temperature,,
+583c8dcf60a16d1d164579f8b4e0a879,zha,LUMI lumi.sens_th_kitch,Kitchen,sensor.lumi_lumi_sens_th_kitch_humidity,Kitchen Humidity,Humidity,device already renamed by you (use --include-renamed-devices to process)
+583c8dcf60a16d1d164579f8b4e0a879,zha,LUMI lumi.sens_th_kitch,Kitchen,sensor.lumi_lumi_sens_th_kitch_temperature,Kitchen Temperature,Temperature,
+4c1aa7fa1dcb98c8b4a1b46381bf81f1,zha,LUMI lumi.sens_th_lroom,Dining Room,sensor.lumi_lumi_sens_th_lroom_humidity,Dining Room Humidity,Humidity,device already renamed by you (use --include-renamed-devices to process)
+4c1aa7fa1dcb98c8b4a1b46381bf81f1,zha,LUMI lumi.sens_th_lroom,Dining Room,sensor.lumi_lumi_sens_th_lroom_temperature,Dining Room Temperature,Temperature,
+3824acf53a8befc43a547b35937ca3fa,zha,LUMI lumi.sensor_ht_cbr,Children's Room,sensor.lumi_lumi_sensor_ht_cbr_humidity,Children's Room Humidity,Humidity,device already renamed by you (use --include-renamed-devices to process)
+3824acf53a8befc43a547b35937ca3fa,zha,LUMI lumi.sensor_ht_cbr,Children's Room,sensor.lumi_lumi_sensor_ht_cbr_temperature,Children's Room Temperature,Temperature,
+e1714607d6a8fb3a3b90af70d035884a,zha,Living Room Temperature DR,Living Room,sensor.living_room_living_room_temperature_dr_humidity,Living Room Humidity,Humidity,device already renamed by you (use --include-renamed-devices to process)
+e1714607d6a8fb3a3b90af70d035884a,zha,Living Room Temperature DR,Living Room,sensor.living_room_living_room_temperature_dr_temperature,Living Room Temperature,Temperature,
