@@ -4,7 +4,21 @@
             "path": "ha_customs_project",
             "envManager": "ms-python.python:venv",
             "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "fastapi/fastapi-tests",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:uv"
         }
     ],
-    "python.terminal.useEnvFile": true
+    "python.terminal.useEnvFile": true,
+    
+    "[python]": {
+        "editor.defaultFormatter": "charliermarsh.ruff",
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            "source.fixAll.ruff": "explicit",
+            "source.organizeImports.ruff": "explicit"
+        }
+    }
 }
